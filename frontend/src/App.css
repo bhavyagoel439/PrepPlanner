@@ -91,3 +91,50 @@ body {
     justify-content: center;
   }
 }
+
+.features {
+  padding: 60px 8%;
+  text-align: center;
+}
+
+.features h2 {
+  font-size: 30px;
+  margin-bottom: 35px;
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  padding: 35px 25px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  text-align: left;
+}
+
+.card h3 {
+  color: #c45b76;
+  margin-bottom: 15px;
+}
+
+.card p {
+  color: #777;
+  line-height: 1.6;
+}
+
+.footer {
+  text-align: center;
+  padding: 30px;
+  background: #f1d2bc;
+  line-height: 1.8;
+}
+
+@media (max-width: 700px) {
+  .card-container {
+    grid-template-columns: 1fr;
+  }
+}

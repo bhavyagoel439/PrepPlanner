@@ -1,28 +1,37 @@
-
 import './App.css'
+import Navbar from './components/Navbar'
+import Hero from './components/Hero'
+import Card from './components/Card'
+import Footer from './components/Footer'
 
 function App() {
   return (
     <div className="app">
-      <nav className="navbar">
-        <h2>PrepPlanner.</h2>
-        <div className="nav-links">
-          <a href="/">Home</a>
-          <a href="/dashboard">Dashboard</a>
-          <a href="/about">About</a>
-          <a href="/login">Login</a>
-        </div>
-      </nav>
+      <Navbar />
+      <Hero />
 
-      <main className="hero">
-        <p className="tagline">PLAN SMARTER. STUDY BETTER.</p>
-        <h1>Your goals, your pace,<br />your success.</h1>
-        <p className="description">
-          Organize your studies, manage your tasks,
-          and make every study session count.
-        </p>
-        <button>Get Started</button>
-      </main>
+      <section className="features">
+        <h2>Everything you need to stay on track</h2>
+
+        <div className="card-container">
+          <Card
+            title="Study Planner"
+            description="Plan your study sessions and organize your daily learning goals."
+          />
+
+          <Card
+            title="Task Manager"
+            description="Keep track of assignments, deadlines, and important tasks."
+          />
+
+          <Card
+            title="Smart Progress"
+            description="Monitor your progress and stay motivated towards your goals."
+          />
+        </div>
+      </section>
+
+      <Footer />
     </div>
   )
 }
