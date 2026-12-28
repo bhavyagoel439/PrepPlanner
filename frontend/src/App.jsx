@@ -1,13 +1,18 @@
 import './App.css'
+import { Routes, Route } from 'react-router-dom'
+
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import Card from './components/Card'
 import Footer from './components/Footer'
 
-function App() {
+import Dashboard from './pages/Dashboard'
+import About from './pages/About'
+import Login from './pages/Login'
+
+function Home() {
   return (
-    <div className="app">
-      <Navbar />
+    <>
       <Hero />
 
       <section className="features">
@@ -30,6 +35,21 @@ function App() {
           />
         </div>
       </section>
+    </>
+  )
+}
+
+function App() {
+  return (
+    <div className="app">
+      <Navbar />
+
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/dashboard" element={<Dashboard />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/login" element={<Login />} />
+      </Routes>
 
       <Footer />
     </div>
