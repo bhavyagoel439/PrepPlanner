@@ -1,3 +1,4 @@
+
 import './App.css'
 import { Routes, Route } from 'react-router-dom'
 
@@ -41,7 +42,7 @@ function Home() {
 
 function App() {
   return (
-    <div className="app">
+    <div className="app min-h-screen flex flex-col">
       <Navbar />
 
       <Routes>
