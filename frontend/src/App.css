@@ -237,3 +237,19 @@ body {
 .login-form button:hover {
   background: #a84460;
 }
+
+.hero-button {
+  display: inline-block;
+  background: #c45b76;
+  color: white;
+  text-decoration: none;
+  padding: 14px 32px;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.hero-button:hover {
+  background: #a84460;
+  transform: translateY(-2px);
+}

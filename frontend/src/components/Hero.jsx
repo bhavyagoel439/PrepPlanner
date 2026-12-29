@@ -1,3 +1,6 @@
+
+import { Link } from 'react-router-dom'
+
 function Hero() {
   return (
     <main className="hero">
@@ -14,7 +17,9 @@ function Hero() {
         and make every study session count.
       </p>
 
-      <button>Get Started</button>
+      <Link to="/dashboard" className="hero-button">
+        Get Started
+      </Link>
     </main>
   )
 }
